@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>What Does a Vacate Clean Include? | Vacate Cleaning Perth</title>
+  <meta name="description" content="Find out exactly what a professional vacate clean includes in Perth. Vacate Cleaning Perth covers every room, surface, and fixture so you get your bond back." />
+  <link rel="canonical" href="https://vacatecleaningperth.net/" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    /* ── TOKENS ─────────────────────────────────────────── */
+    :root {
+      --sky:     #0A74DA;
+      --sky-lt:  #E8F2FD;
+      --teal:    #00B4A6;
+      --slate:   #1C2B3A;
+      --mid:     #4B5F72;
+      --fog:     #F0F5FA;
+      --white:   #FFFFFF;
+      --check:   #00C48C;
+      --warn:    #F5A623;
+
+      --display: 'Syne', sans-serif;
+      --body:    'Inter', sans-serif;
+
+      --r: 10px;
+      --shadow: 0 4px 24px rgba(10,116,218,.10);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--body);
+      color: var(--slate);
+      background: var(--white);
+      line-height: 1.65;
+    }
+
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+
+    /* ── UTILITY ─────────────────────────────────────────── */
+    .container { width: min(1120px, 92%); margin-inline: auto; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 14px 28px; border-radius: 50px; font-family: var(--body);
+      font-weight: 600; font-size: 1rem; cursor: pointer; border: none;
+      transition: transform .15s, box-shadow .15s;
+    }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(10,116,218,.25); }
+    .btn-primary { background: var(--sky); color: var(--white); }
+    .btn-ghost   { background: transparent; color: var(--sky); border: 2px solid var(--sky); }
+
+    /* ── NAV ─────────────────────────────────────────────── */
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(255,255,255,.92); backdrop-filter: blur(12px);
+      border-bottom: 1px solid #e0e9f5;
+      padding: 14px 0;
+    }
+    nav .inner {
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .logo {
+      font-family: var(--display); font-size: 1.25rem; font-weight: 800;
+      color: var(--sky); letter-spacing: -.5px;
+    }
+    .logo span { color: var(--teal); }
+    .nav-cta { font-size: .9rem; padding: 10px 22px; }
+
+    /* ── HERO ────────────────────────────────────────────── */
+    .hero {
+      background: linear-gradient(135deg, var(--slate) 0%, #0d3b5c 60%, #0A74DA 100%);
+      color: var(--white);
+      padding: 96px 0 80px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    .hero-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;
+      position: relative;
+    }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(0,180,166,.2); border: 1px solid rgba(0,180,166,.4);
+      color: #5EEAD4; font-size: .8rem; font-weight: 600; letter-spacing: .08em;
+      text-transform: uppercase; padding: 6px 14px; border-radius: 50px;
+      margin-bottom: 24px;
+    }
+    .hero h1 {
+      font-family: var(--display); font-size: clamp(2.2rem, 5vw, 3.6rem);
+      font-weight: 800; line-height: 1.1; letter-spacing: -.02em;
+      margin-bottom: 20px;
+    }
+    .hero h1 em { font-style: normal; color: #5EEAD4; }
+    .hero p {
+      font-size: 1.1rem; color: rgba(255,255,255,.8);
+      max-width: 480px; margin-bottom: 36px;
+    }
+    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn-hero { background: var(--teal); color: var(--white); }
+    .btn-hero:hover { box-shadow: 0 8px 24px rgba(0,180,166,.35); }
+
+    /* Bond badge */
+    .bond-card {
+      background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.15);
+      border-radius: 20px; padding: 36px; backdrop-filter: blur(8px);
+    }
+    .bond-card .big-stat {
+      font-family: var(--display); font-size: 4rem; font-weight: 800;
+      color: var(--teal); line-height: 1;
+    }
+    .bond-card .stat-label { color: rgba(255,255,255,.7); font-size: .95rem; margin-top: 6px; }
+    .bond-divider { height: 1px; background: rgba(255,255,255,.1); margin: 24px 0; }
+    .bond-points { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+    .bond-points li { display: flex; align-items: center; gap: 10px; font-size: .9rem; color: rgba(255,255,255,.85); }
+    .bond-points li::before {
+      content: '✓'; width: 22px; height: 22px; min-width: 22px;
+      background: var(--check); border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: .7rem; font-weight: 700; color: white;
+    }
+
+    /* ── INTRO STRIP ─────────────────────────────────────── */
+    .intro {
+      background: var(--fog); padding: 56px 0;
+      border-bottom: 1px solid #dde8f4;
+    }
+    .intro-inner {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px;
+    }
+    .intro-card {
+      background: var(--white); border-radius: var(--r);
+      padding: 28px; border: 1px solid #e0eaf5;
+      box-shadow: var(--shadow);
+    }
+    .intro-icon { font-size: 2rem; margin-bottom: 14px; }
+    .intro-card h3 { font-family: var(--display); font-size: 1rem; font-weight: 700; margin-bottom: 8px; }
+    .intro-card p { font-size: .9rem; color: var(--mid); }
+
+    /* ── SECTION HEADING ─────────────────────────────────── */
+    .section-head { text-align: center; margin-bottom: 56px; }
+    .section-head .tag {
+      display: inline-block; background: var(--sky-lt); color: var(--sky);
+      font-size: .78rem; font-weight: 700; letter-spacing: .08em;
+      text-transform: uppercase; padding: 5px 14px; border-radius: 50px;
+      margin-bottom: 16px;
+    }
+    .section-head h2 {
+      font-family: var(--display); font-size: clamp(1.8rem, 4vw, 2.8rem);
+      font-weight: 800; letter-spacing: -.02em; line-height: 1.15;
+      margin-bottom: 14px;
+    }
+    .section-head p { color: var(--mid); max-width: 580px; margin-inline: auto; font-size: 1.05rem; }
+
+    /* ── ROOM SECTIONS ───────────────────────────────────── */
+    .rooms { padding: 96px 0; }
+    .rooms-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
+
+    .room-card {
+      background: var(--white); border: 1px solid #dde8f4;
+      border-radius: 16px; overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: transform .2s, box-shadow .2s;
+    }
+    .room-card:hover { transform: translateY(-4px); box-shadow: 0 12px 36px rgba(10,116,218,.14); }
+    .room-header {
+      background: linear-gradient(90deg, var(--sky) 0%, var(--teal) 100%);
+      padding: 20px 24px; display: flex; align-items: center; gap: 14px;
+    }
+    .room-header.alt { background: linear-gradient(90deg, #0d3b5c 0%, var(--sky) 100%); }
+    .room-header.warm { background: linear-gradient(90deg, #0a5c4a 0%, var(--teal) 100%); }
+    .room-header.gold { background: linear-gradient(90deg, #7c4a00 0%, var(--warn) 100%); }
+    .room-icon { font-size: 1.8rem; }
+    .room-header h3 { font-family: var(--display); font-size: 1.15rem; font-weight: 700; color: var(--white); }
+    .room-body { padding: 24px; }
+    .checklist { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .checklist li {
+      display: flex; align-items: flex-start; gap: 10px;
+      font-size: .9rem; color: var(--mid); line-height: 1.4;
+    }
+    .checklist li .ck {
+      width: 20px; height: 20px; min-width: 20px; margin-top: 2px;
+      background: var(--check); border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: .65rem; color: white; font-weight: 700;
+    }
+
+    /* Wide card */
+    .room-card.wide { grid-column: 1 / -1; }
+    .room-card.wide .room-body {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px;
+    }
+    .sub-list h4 { font-family: var(--display); font-size: .9rem; font-weight: 700; margin-bottom: 12px; color: var(--slate); }
+
+    /* ── EXTRAS TABLE ────────────────────────────────────── */
+    .extras { background: var(--fog); padding: 80px 0; }
+    .extras-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .extra-item {
+      background: var(--white); border: 1px solid #dde8f4;
+      border-radius: var(--r); padding: 20px;
+      display: flex; align-items: flex-start; gap: 14px;
+    }
+    .extra-icon {
+      width: 44px; height: 44px; min-width: 44px; border-radius: 10px;
+      background: var(--sky-lt); display: flex; align-items: center;
+      justify-content: center; font-size: 1.3rem;
+    }
+    .extra-item h4 { font-family: var(--display); font-size: .95rem; font-weight: 700; margin-bottom: 4px; }
+    .extra-item p  { font-size: .85rem; color: var(--mid); }
+
+    /* ── PROCESS ─────────────────────────────────────────── */
+    .process { padding: 96px 0; }
+    .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; position: relative; }
+    .steps::before {
+      content: '';
+      position: absolute; top: 36px; left: 15%; right: 15%;
+      height: 2px; background: linear-gradient(90deg, var(--sky), var(--teal));
+      z-index: 0;
+    }
+    .step { text-align: center; position: relative; z-index: 1; }
+    .step-num {
+      width: 72px; height: 72px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--sky), var(--teal));
+      color: white; font-family: var(--display); font-size: 1.4rem; font-weight: 800;
+      display: flex; align-items: center; justify-content: center;
+      margin: 0 auto 20px; box-shadow: 0 4px 16px rgba(10,116,218,.3);
+    }
+    .step h3 { font-family: var(--display); font-size: 1rem; font-weight: 700; margin-bottom: 8px; }
+    .step p  { font-size: .875rem; color: var(--mid); }
+
+    /* ── GUARANTEE BANNER ────────────────────────────────── */
+    .guarantee {
+      background: linear-gradient(135deg, var(--teal), #008c7d);
+      color: var(--white); padding: 64px 0; text-align: center;
+    }
+    .guarantee h2 { font-family: var(--display); font-size: clamp(1.8rem, 4vw, 2.6rem); font-weight: 800; margin-bottom: 14px; }
+    .guarantee p { font-size: 1.05rem; opacity: .88; max-width: 560px; margin: 0 auto 32px; }
+    .guarantee .btn-white { background: white; color: var(--teal); }
+    .guarantee .btn-white:hover { box-shadow: 0 8px 24px rgba(0,0,0,.15); }
+
+    /* ── FAQ ─────────────────────────────────────────────── */
+    .faq { padding: 96px 0; }
+    .faq-list { max-width: 760px; margin-inline: auto; display: flex; flex-direction: column; gap: 16px; }
+    details {
+      background: var(--white); border: 1px solid #dde8f4;
+      border-radius: var(--r); overflow: hidden;
+    }
+    summary {
+      padding: 20px 24px; font-family: var(--display); font-size: 1rem; font-weight: 700;
+      cursor: pointer; display: flex; justify-content: space-between; align-items: center;
+      list-style: none; color: var(--slate);
+      transition: background .15s;
+    }
+    summary:hover { background: var(--fog); }
+    summary::after { content: '+'; font-size: 1.4rem; color: var(--sky); font-weight: 400; flex-shrink: 0; }
+    details[open] summary::after { content: '−'; }
+    details[open] summary { background: var(--sky-lt); }
+    .faq-body { padding: 0 24px 20px; color: var(--mid); font-size: .95rem; }
+
+    /* ── CTA SECTION ─────────────────────────────────────── */
+    .cta-section {
+      background: var(--slate); color: white;
+      padding: 96px 0; text-align: center;
+    }
+    .cta-section h2 { font-family: var(--display); font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 800; margin-bottom: 14px; }
+    .cta-section p { color: rgba(255,255,255,.7); font-size: 1.05rem; max-width: 540px; margin: 0 auto 36px; }
+    .cta-actions { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+
+    /* ── FOOTER ──────────────────────────────────────────── */
+    footer {
+      background: #111d29; color: rgba(255,255,255,.55);
+      padding: 40px 0; font-size: .875rem; text-align: center;
+    }
+    footer a { color: rgba(255,255,255,.75); }
+    footer a:hover { color: var(--teal); }
+    footer .footer-logo { font-family: var(--display); font-size: 1.1rem; font-weight: 800; color: var(--white); margin-bottom: 12px; }
+    footer .footer-logo span { color: var(--teal); }
+    footer p + p { margin-top: 8px; }
+
+    /* ── RESPONSIVE ──────────────────────────────────────── */
+    @media (max-width: 900px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .bond-card { display: none; }
+      .intro-inner { grid-template-columns: 1fr; }
+      .rooms-grid { grid-template-columns: 1fr; }
+      .room-card.wide .room-body { grid-template-columns: 1fr; }
+      .extras-grid { grid-template-columns: repeat(2, 1fr); }
+      .steps { grid-template-columns: repeat(2, 1fr); }
+      .steps::before { display: none; }
+    }
+    @media (max-width: 560px) {
+      .extras-grid { grid-template-columns: 1fr; }
+      .steps { grid-template-columns: 1fr; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; animation: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="container inner">
+      <a href="https://vacatecleaningperth.net/" class="logo">Vacate Cleaning <span>Perth</span></a>
+      <a href="#get-quote" class="btn btn-primary nav-cta">Get a Free Quote</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow">📋 Perth's Bond-Back Specialists</div>
+          <h1>What Does a <em>Vacate Clean</em> Include in Perth?</h1>
+          <p>A professional end-of-lease clean covers every room, surface, fixture, and appliance — giving your property the deep clean it needs so your landlord is satisfied and your bond comes back in full.</p>
+          <div class="hero-actions">
+            <a href="#rooms" class="btn btn-hero">See the Full Checklist</a>
+            <a href="https://vacatecleaningperth.net/" class="btn btn-ghost" style="color:#5EEAD4; border-color:#5EEAD4;">Visit Our Site</a>
+          </div>
+        </div>
+        <div class="bond-card">
+          <div class="big-stat">100%</div>
+          <div class="stat-label">Bond-back guarantee on every job</div>
+          <div class="bond-divider"></div>
+          <ul class="bond-points">
+            <li>REIWA-standard clean checklist</li>
+            <li>Re-clean free within 72 hours if needed</li>
+            <li>Fully insured & police-checked cleaners</li>
+            <li>Available 7 days including public holidays</li>
+            <li>Eco-friendly hospital-grade products</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO STRIP -->
+  <section class="intro">
+    <div class="container">
+      <div class="intro-inner">
+        <div class="intro-card">
+          <div class="intro-icon">🏠</div>
+          <h3>What Is a Vacate Clean?</h3>
+          <p>Also called an end-of-lease or bond clean, a vacate clean is a thorough, top-to-bottom clean of your property when you move out — carried out to the standard required by your landlord or property manager.</p>
+        </div>
+        <div class="intro-card">
+          <div class="intro-icon">📜</div>
+          <h3>Is It a Legal Requirement?</h3>
+          <p>In Western Australia, tenants are required to return the property in the same condition as when they moved in. A professional vacate clean ensures the property meets REIWA inspection standards and maximises your bond return.</p>
+        </div>
+        <div class="intro-card">
+          <div class="intro-icon">⏱️</div>
+          <h3>How Long Does It Take?</h3>
+          <p>A typical 3-bedroom Perth home takes 6–10 hours with a team. The duration depends on property size, condition, and any add-on services like carpet steam cleaning or pest control.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROOM CHECKLIST -->
+  <section class="rooms" id="rooms">
+    <div class="container">
+      <div class="section-head">
+        <div class="tag">Complete Checklist</div>
+        <h2>Every Room. Every Surface. Every Detail.</h2>
+        <p>Here's exactly what our professional vacate cleaners cover across your entire Perth property — the same checklist your property manager will use on inspection day.</p>
+      </div>
+
+      <div class="rooms-grid">
+
+        <!-- Kitchen -->
+        <div class="room-card">
+          <div class="room-header">
+            <span class="room-icon">🍳</span>
+            <h3>Kitchen</h3>
+          </div>
+          <div class="room-body">
+            <ul class="checklist">
+              <li><span class="ck">✓</span>Oven interior: racks, tray, door glass, seals — degreased</li>
+              <li><span class="ck">✓</span>Stovetop, burners, and drip trays cleaned and polished</li>
+              <li><span class="ck">✓</span>Rangehood filters, interior, and exterior degreased</li>
+              <li><span class="ck">✓</span>Dishwasher interior, filter, and door seals cleaned</li>
+              <li><span class="ck">✓</span>All cupboards and drawers — inside, outside, and handles</li>
+              <li><span class="ck">✓</span>Benchtops, splashback, and sink scrubbed and polished</li>
+              <li><span class="ck">✓</span>Microwave inside and out</li>
+              <li><span class="ck">✓</span>Fridge (if left behind) — interior, exterior, and seals</li>
+              <li><span class="ck">✓</span>Skirting boards, light switches, power points, and walls</li>
+              <li><span class="ck">✓</span>Floors swept and mopped</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Bathrooms -->
+        <div class="room-card">
+          <div class="room-header alt">
+            <span class="room-icon">🚿</span>
+            <h3>Bathrooms & Ensuite</h3>
+          </div>
+          <div class="room-body">
+            <ul class="checklist">
+              <li><span class="ck">✓</span>Shower recess, tiles, screen, and frame — mould and soap scum removed</li>
+              <li><span class="ck">✓</span>Bathtub scrubbed and polished inside and out</li>
+              <li><span class="ck">✓</span>Toilet bowl, seat, lid, cistern, and base sanitised</li>
+              <li><span class="ck">✓</span>Vanity, basin, taps, and mirror cleaned and polished</li>
+              <li><span class="ck">✓</span>Exhaust fan covers dusted and cleaned</li>
+              <li><span class="ck">✓</span>Cabinet interiors and exteriors wiped down</li>
+              <li><span class="ck">✓</span>Towel rails and fixtures polished</li>
+              <li><span class="ck">✓</span>Grout scrubbed where accessible</li>
+              <li><span class="ck">✓</span>Skirting boards and light switches cleaned</li>
+              <li><span class="ck">✓</span>Floor tiles scrubbed and mopped</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Bedrooms -->
+        <div class="room-card">
+          <div class="room-header warm">
+            <span class="room-icon">🛏️</span>
+            <h3>Bedrooms</h3>
+          </div>
+          <div class="room-body">
+            <ul class="checklist">
+              <li><span class="ck">✓</span>Wardrobes — rails, shelves, floors, and doors inside and out</li>
+              <li><span class="ck">✓</span>All windows — glass, tracks, sills, and frames cleaned</li>
+              <li><span class="ck">✓</span>Ceiling fans, light fittings, and smoke detectors dusted</li>
+              <li><span class="ck">✓</span>Skirting boards, door frames, and architraves wiped down</li>
+              <li><span class="ck">✓</span>Wall marks and scuffs spot-cleaned</li>
+              <li><span class="ck">✓</span>Light switches and power points cleaned</li>
+              <li><span class="ck">✓</span>Blinds dusted or wiped (curtains excluded unless add-on)</li>
+              <li><span class="ck">✓</span>Floors vacuumed and mopped (or carpets vacuumed)</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Living Areas -->
+        <div class="room-card">
+          <div class="room-header gold">
+            <span class="room-icon">🛋️</span>
+            <h3>Living & Dining Areas</h3>
+          </div>
+          <div class="room-body">
+            <ul class="checklist">
+              <li><span class="ck">✓</span>Ceiling cobwebs removed throughout</li>
+              <li><span class="ck">✓</span>Air vents and ducted heating/cooling grilles dusted</li>
+              <li><span class="ck">✓</span>All windows cleaned inside (outside available as add-on)</li>
+              <li><span class="ck">✓</span>Skirting boards and door frames wiped</li>
+              <li><span class="ck">✓</span>Light fittings and switches cleaned</li>
+              <li><span class="ck">✓</span>Fireplace and mantle wiped (if applicable)</li>
+              <li><span class="ck">✓</span>Balcony or alfresco area swept (if applicable)</li>
+              <li><span class="ck">✓</span>Hard floors vacuumed and mopped; carpet vacuumed</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Laundry + Garage wide card -->
+        <div class="room-card wide">
+          <div class="room-header" style="background: linear-gradient(90deg, #2c3e50 0%, #4a6fa5 100%);">
+            <span class="room-icon">🧺</span>
+            <h3>Laundry, Garage & Additional Areas</h3>
+          </div>
+          <div class="room-body">
+            <div class="sub-list">
+              <h4>🧺 Laundry</h4>
+              <ul class="checklist">
+                <li><span class="ck">✓</span>Trough and taps scrubbed</li>
+                <li><span class="ck">✓</span>Washing machine recess and dryer area wiped</li>
+                <li><span class="ck">✓</span>Cupboards inside and out cleaned</li>
+                <li><span class="ck">✓</span>Floor scrubbed and mopped</li>
+                <li><span class="ck">✓</span>Walls and skirting boards wiped</li>
+              </ul>
+            </div>
+            <div class="sub-list">
+              <h4>🚗 Garage</h4>
+              <ul class="checklist">
+                <li><span class="ck">✓</span>Garage floor swept and pressure-washed (if applicable)</li>
+                <li><span class="ck">✓</span>Walls and shelving wiped down</li>
+                <li><span class="ck">✓</span>Cobwebs removed from corners and ceiling</li>
+                <li><span class="ck">✓</span>Light switches and power points wiped</li>
+                <li><span class="ck">✓</span>Garage door rail and frame wiped</li>
+              </ul>
+            </div>
+            <div class="sub-list">
+              <h4>🌿 Outdoors & Extras</h4>
+              <ul class="checklist">
+                <li><span class="ck">✓</span>Front and rear verandas swept</li>
+                <li><span class="ck">✓</span>Driveway and paths swept (not power-washed unless requested)</li>
+                <li><span class="ck">✓</span>Garden beds tidied of obvious rubbish</li>
+                <li><span class="ck">✓</span>Letterbox wiped</li>
+                <li><span class="ck">✓</span>Rubbish bins emptied and wiped</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- POPULAR ADD-ONS -->
+  <section class="extras">
+    <div class="container">
+      <div class="section-head">
+        <div class="tag">Optional Add-Ons</div>
+        <h2>Popular Services to Maximise Your Bond Return</h2>
+        <p>Many landlords and property managers expect these services. Add them to your vacate clean for a stress-free inspection day.</p>
+      </div>
+      <div class="extras-grid">
+        <div class="extra-item">
+          <div class="extra-icon">🧽</div>
+          <div>
+            <h4>Carpet Steam Cleaning</h4>
+            <p>Hot water extraction removes deep stains, pet dander, and odours. Often required by lease agreements.</p>
+          </div>
+        </div>
+        <div class="extra-item">
+          <div class="extra-icon">🪟</div>
+          <div>
+            <h4>External Window Cleaning</h4>
+            <p>Full exterior glass clean for a spotless finish on all windows and sliding doors.</p>
+          </div>
+        </div>
+        <div class="extra-item">
+          <div class="extra-icon">🐜</div>
+          <div>
+            <h4>Pest Control</h4>
+            <p>General pest spray for cockroaches, ants, and spiders. Flea treatment available for pet-owners.</p>
+          </div>
+        </div>
+        <div class="extra-item">
+          <div class="extra-icon">🪜</div>
+          <div>
+            <h4>Wall Washing</h4>
+            <p>Full wall wash for scuffs, fingerprints, and marks — ideal if you have children or pets.</p>
+          </div>
+        </div>
+        <div class="extra-item">
+          <div class="extra-icon">🌿</div>
+          <div>
+            <h4>Lawn Mowing & Garden Tidy</h4>
+            <p>Mow lawns, edge paths, trim hedges, and clear garden beds to meet lease-end standards.</p>
+          </div>
+        </div>
+        <div class="extra-item">
+          <div class="extra-icon">🧱</div>
+          <div>
+            <h4>Pressure Washing</h4>
+            <p>High-pressure wash for driveways, paths, decks, and concrete areas to remove built-up grime.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="process">
+    <div class="container">
+      <div class="section-head">
+        <div class="tag">How It Works</div>
+        <h2>Book Your Vacate Clean in 4 Simple Steps</h2>
+        <p>We make the process as easy as possible so you can focus on your move, not the cleaning.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>Get a Free Quote</h3>
+          <p>Tell us your property size and move-out date online or by phone. We'll give you a fixed price — no surprises.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>Confirm Your Booking</h3>
+          <p>Choose a date and time that suits you. We're available 7 days a week including Perth public holidays.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>We Clean Your Property</h3>
+          <p>Our experienced team arrives fully equipped and works through every item on the REIWA-standard checklist.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <h3>Pass Your Inspection</h3>
+          <p>Hand back the keys with confidence. If anything is flagged, we'll re-clean within 72 hours at no extra cost.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUARANTEE -->
+  <section class="guarantee">
+    <div class="container">
+      <h2>Our Bond-Back Guarantee</h2>
+      <p>We're so confident in the quality of our work that if your property manager is not satisfied, we'll return and re-clean the flagged areas for free — within 72 hours of your inspection.</p>
+      <a href="https://vacatecleaningperth.net/" class="btn btn-white">Learn More About Our Guarantee</a>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <div class="container">
+      <div class="section-head">
+        <div class="tag">FAQ</div>
+        <h2>Common Questions About Vacate Cleaning in Perth</h2>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>What is NOT included in a standard vacate clean?</summary>
+          <div class="faq-body">A standard vacate clean does not include carpet steam cleaning, external window cleaning, pest control, lawn mowing, rubbish removal, or wall washing. These are available as add-on services. We'll always confirm the full scope before we begin so there are no surprises on inspection day.</div>
+        </details>
+        <details>
+          <summary>Do I need to provide cleaning products or equipment?</summary>
+          <div class="faq-body">No. Our team arrives with everything needed — commercial-grade cleaning products, equipment, and supplies. You don't need to have anything available at the property. We use eco-friendly, hospital-grade products safe for children and pets.</div>
+        </details>
+        <details>
+          <summary>Does the property need to be empty before the clean?</summary>
+          <div class="faq-body">Yes. The property should be fully vacated (furniture removed) before we arrive for a vacate clean. This allows us to clean every surface thoroughly, including under and behind fixtures. If you still have items present, let us know so we can advise accordingly.</div>
+        </details>
+        <details>
+          <summary>How far in advance should I book?</summary>
+          <div class="faq-body">We recommend booking at least 3–5 days before your vacate date to guarantee your preferred time slot, especially towards the end of the month when demand is highest in Perth. Last-minute bookings are sometimes possible — call us to check availability.</div>
+        </details>
+        <details>
+          <summary>Is the 72-hour re-clean guarantee really free?</summary>
+          <div class="faq-body">Yes, completely free. If your property manager flags any area that was included in your original clean scope, we return within 72 hours and address it at no additional charge. You simply need to provide us with the property manager's inspection report.</div>
+        </details>
+        <details>
+          <summary>Do you service all Perth suburbs?</summary>
+          <div class="faq-body">Yes. Vacate Cleaning Perth services all suburbs across the greater Perth metropolitan area including the North, South, East, and inner-city suburbs. We also cover Mandurah, Rockingham, and surrounding areas. Visit <a href="https://vacatecleaningperth.net/" style="color:var(--sky)">vacatecleaningperth.net</a> for the full list of service areas.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="cta-section" id="get-quote">
+    <div class="container">
+      <h2>Ready to Book Your Vacate Clean in Perth?</h2>
+      <p>Get a free, fixed-price quote today. No hidden fees, no stress — just a spotless property and your bond back where it belongs.</p>
+      <div class="cta-actions">
+        <a href="https://vacatecleaningperth.net/" class="btn btn-primary" style="background:var(--teal);">Get a Free Quote</a>
+        <a href="https://vacatecleaningperth.net/" class="btn btn-ghost" style="color:white; border-color:rgba(255,255,255,.4);">Visit vacatecleaningperth.net</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-logo">Vacate Cleaning <span>Perth</span></div>
+      <p>Professional end-of-lease cleaning services across Perth, WA.</p>
+      <p>
+        <a href="https://vacatecleaningperth.net/">vacatecleaningperth.net</a>
+        &nbsp;|&nbsp; Available 7 days a week
+      </p>
+      <p style="margin-top:20px; font-size:.8rem; opacity:.5;">© 2025 Vacate Cleaning Perth. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
